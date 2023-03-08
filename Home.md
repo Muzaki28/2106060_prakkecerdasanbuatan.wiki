@@ -19,7 +19,7 @@
       "source": [
         "Nama  : Muzaki Ahmad Ramdi\n",
         "<br>\n",
-        "NIM : 2106100\n",
+        "NIM : 2106060\n",
         "<br>\n",
         "Kelas : Teknik Imformatika C\n",
         "<hr>\n",
