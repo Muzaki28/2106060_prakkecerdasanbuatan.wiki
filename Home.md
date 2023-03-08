@@ -17,7 +17,7 @@
     {
       "cell_type": "markdown",
       "source": [
-        "Nama  : Arvin Muhammad Ajif\n",
+        "Nama  : Muzaki Ahmad Ramdi\n",
         "<br>\n",
         "NIM : 2106100\n",
         "<br>\n",
